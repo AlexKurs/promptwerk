@@ -1,0 +1,1 @@
+{"name":"@promptwerk/model-adapter","version":"0.2.0","private":true,"type":"module","exports":{".":"./src/index.ts","./openai":"./src/openai.ts"}}

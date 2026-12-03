@@ -1,0 +1,16 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+artifacts/
+data/
+tmp/
+output/
+reference/
+thesis/
+coverage/
+*.log
+.DS_Store
+/manifest.json

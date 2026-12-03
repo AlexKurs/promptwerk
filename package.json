@@ -1,0 +1,44 @@
+{
+  "name": "promptwerk",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24.12.0 <25",
+    "npm": ">=11 <12"
+  },
+  "packageManager": "npm@11.6.2",
+  "scripts": {
+    "dev": "node scripts/web.mjs dev",
+    "build": "node scripts/web.mjs build",
+    "start": "node scripts/web.mjs start",
+    "typecheck": "tsc --noEmit && npm run typecheck --workspace @promptwerk/web",
+    "test": "vitest run",
+    "verify": "tsx scripts/verify.ts",
+    "doctor": "tsx scripts/cli.ts doctor",
+    "experiment": "tsx scripts/cli.ts",
+    "benchmark:check": "tsx scripts/cli.ts benchmark-check",
+    "smoke:web": "tsx scripts/http-smoke.ts",
+    "export:thesis": "tsx scripts/cli.ts export-thesis",
+    "smoke:studio": "tsx scripts/v02-http-smoke.ts",
+    "export:source": "tsx scripts/cli.ts export-source",
+    "reproducibility": "tsx scripts/cli.ts reproducibility",
+    "smoke:experiments": "tsx scripts/v03-http-smoke.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.0.3",
+    "drizzle-orm": "0.45.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "7.6.13",
+    "@types/node": "24.12.0",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "5.0.5"
+  }
+}

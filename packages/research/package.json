@@ -1,0 +1,1 @@
+{"name":"@promptwerk/research","version":"0.3.0","private":true,"type":"module","exports":{".":"./src/index.ts","./controller":"./src/controller.ts","./jobs":"./src/jobs.ts","./evaluation":"./src/evaluation.ts","./errors":"./src/errors.ts","./archive":"./src/archive.ts","./source":"./src/source.ts"}}

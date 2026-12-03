@@ -1,0 +1,5 @@
+{
+  "compilerOptions": {"target":"ES2022","lib":["ES2022","DOM"],"module":"ESNext","moduleResolution":"Bundler","strict":true,"esModuleInterop":true,"resolveJsonModule":true,"skipLibCheck":true,"noEmit":true,"types":["node"]},
+  "include":["packages/**/*.ts","scripts/**/*.ts","tests/**/*.ts","vitest.config.ts"],
+  "exclude":["node_modules","apps","artifacts","benchmarks"]
+}
